@@ -1,0 +1,831 @@
+{
+  "create_tenant": {
+    "status": 201,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:36 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 b22d6cb5246bd22401f1ba918a6e6ff4.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "miz_Fdg-zhvOQP709_3Uj_Kr50qs3D5RN9ydcnEh2SM2PDg-UZ2GBw=="
+    },
+    "body": {
+      "tenant_id": "tbedf3aef",
+      "api_key": "<REDACTED_API_KEY>",
+      "ndr_events": 2000
+    },
+    "attempts": 1
+  },
+  "list_ndr_open": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:36 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 6d8056d56119f10e4951d49144b947ca.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "16KfdbSgqsBjMKR4W1yG4qeep2nbx4ZvKqoXmPAfKo8fHvpB0QVrDg=="
+    },
+    "body": {
+      "data": [
+        {
+          "ndr_id": "NDRBEDF00001",
+          "awb": "DLVBEDF100000",
+          "brand": "Wakefit",
+          "reason_code": "CUSTOMER_NOT_REACHABLE",
+          "courier_remark": "Phone switched off, no answer at door",
+          "attempt_no": 2,
+          "attempted_at": "2026-12-20T21:59:49.677Z",
+          "payment_mode": "COD",
+          "cod_amount": 399,
+          "customer": {
+            "name": "Kavya Sharma",
+            "phone": "9167021521",
+            "preferred_language": null
+          },
+          "address": {
+            "line1": "108, Civil Lines",
+            "city": "Mumbai",
+            "pincode": "400013"
+          },
+          "items": [
+            {
+              "sku": "SKU8413",
+              "name": "Kurta",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "ndr_id": "NDRBEDF00002",
+          "awb": "DLVBEDF100001",
+          "brand": "Plum",
+          "reason_code": "CUSTOMER_NOT_REACHABLE",
+          "courier_remark": "Phone switched off, no answer at door",
+          "attempt_no": 2,
+          "attempted_at": "2026-12-20T21:30:35.181Z",
+          "payment_mode": "COD",
+          "cod_amount": 749,
+          "customer": {
+            "name": "Sneha Yadav",
+            "phone": "9215336851",
+            "preferred_language": null
+          },
+          "address": {
+            "line1": "332, Gandhi Nagar",
+            "city": "Delhi",
+            "pincode": "110033"
+          },
+          "items": [
+            {
+              "sku": "SKU1376",
+              "name": "Kurta",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "ndr_id": "NDRBEDF00003",
+          "awb": "DLVBEDF100002",
+          "brand": "boAt",
+          "reason_code": "CUSTOMER_NOT_REACHABLE",
+          "courier_remark": "Phone switched off, no answer at door",
+          "attempt_no": 1,
+          "attempted_at": "2026-12-21T11:53:47.324Z",
+          "payment_mode": "COD",
+          "cod_amount": 649,
+          "customer": {
+            "name": "Karthik Pillai",
+            "phone": "9358647758",
+            "preferred_language": "hi"
+          },
+          "address": {
+            "line1": "247, Sector 12",
+            "city": "Mumbai",
+            "pincode": "400012"
+          },
+          "items": [
+            {
+              "sku": "SKU9087",
+              "name": "Trimmer",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "ndr_id": "NDRBEDF00004",
+          "awb": "DLVBEDF100003",
+          "brand": "Sugar Cosmetics",
+          "reason_code": "CUSTOMER_NOT_REACHABLE",
+          "courier_remark": "Phone switched off, no answer at door",
+          "attempt_no": 2,
+          "attempted_at": "2026-12-23T13:23:31.771Z",
+          "payment_mode": "COD",
+          "cod_amount": 999,
+          "customer": {
+            "name": "Kavya Rao",
+            "phone": "9260626269",
+            "preferred_language": "hi"
+          },
+          "address": {
+            "line1": "46, Indiranagar 2nd Stage",
+            "city": "Delhi",
+            "pincode": "110014"
+          },
+          "items": [
+            {
+              "sku": "SKU6152",
+              "name": "Wireless earbuds",
+              "qty": 1
+            }
+          ]
+        },
+        {
+          "ndr_id": "NDRBEDF00005",
+          "awb": "DLVBEDF100004",
+          "brand": "Mamaearth",
+          "reason_code": "CUSTOMER_NOT_REACHABLE",
+          "courier_remark": "Phone switched off, no answer at door",
+          "attempt_no": 2,
+          "attempted_at": "2026-12-22T04:48:23.783Z",
+          "payment_mode": "COD",
+          "cod_amount": 999,
+          "customer": {
+            "name": "Kavya Krishnan",
+            "phone": "9412983058",
+            "preferred_language": null
+          },
+          "address": {
+            "line1": "218, Gandhi Nagar",
+            "city": "Bengaluru",
+            "pincode": "560076"
+          },
+          "items": [
+            {
+              "sku": "SKU7208",
+              "name": "Pillow",
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "page": 1,
+      "per_page": 5,
+      "total": 2000,
+      "next_page": 2
+    },
+    "attempts": 1
+  },
+  "get_ndr_by_awb": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:37 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 71be4c18c7a0500d5481542b47e3dcbe.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "QoO2a8JJpIfYaICUFz9Lde3W5zoxF-AqYF00Do1JXKwoIlTespqX1A=="
+    },
+    "body": {
+      "data": [
+        {
+          "ndr_id": "NDRBEDF00001",
+          "awb": "DLVBEDF100000",
+          "brand": "Wakefit",
+          "reason_code": "CUSTOMER_NOT_REACHABLE",
+          "courier_remark": "Phone switched off, no answer at door",
+          "attempt_no": 2,
+          "attempted_at": "2026-12-20T21:59:49.677Z",
+          "payment_mode": "COD",
+          "cod_amount": 399,
+          "customer": {
+            "name": "Kavya Sharma",
+            "phone": "9167021521",
+            "preferred_language": null
+          },
+          "address": {
+            "line1": "108, Civil Lines",
+            "city": "Mumbai",
+            "pincode": "400013"
+          },
+          "items": [
+            {
+              "sku": "SKU8413",
+              "name": "Kurta",
+              "qty": 1
+            }
+          ],
+          "status": "open"
+        }
+      ],
+      "page": 1,
+      "per_page": 1,
+      "total": 1,
+      "next_page": null
+    },
+    "attempts": 1
+  },
+  "get_shipment_before": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:37 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 a0d6e5ea3f870c0f500187089ec88cbe.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "Lu84fuheDoS9Why8KOLhkjl8c5VKdJD5Gtqg02k2uL7xq0sOXsbweA=="
+    },
+    "body": {
+      "awb": "DLVBEDF100000",
+      "brand": "Wakefit",
+      "status": "NDR",
+      "payment_mode": "COD",
+      "cod_amount": 399,
+      "address": {
+        "line1": "108, Civil Lines",
+        "city": "Mumbai",
+        "pincode": "400013"
+      },
+      "next_attempt": null,
+      "opted_out": false,
+      "timeline": [
+        {
+          "at": "2026-12-20T21:59:49.677Z",
+          "event": "DELIVERY_FAILED",
+          "detail": "CUSTOMER_NOT_REACHABLE"
+        }
+      ]
+    },
+    "attempts": 1
+  },
+  "create_sandbox_ndr": {
+    "status": 201,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:37 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 f909399d91bd750b8a60e2cf485b766a.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "W-WKyQllHwdicc5r9QRuNJzh1JqcWmZ7KZX8aN09e2q1AGbzLaXpYw=="
+    },
+    "body": {
+      "ndr_id": "NDRS0346B185",
+      "awb": "DLVS962DA675",
+      "brand": "Wakefit",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "courier_remark": "Phone switched off, no answer at door",
+      "attempt_no": 2,
+      "attempted_at": "2026-12-24T05:33:37.770Z",
+      "payment_mode": "COD",
+      "cod_amount": 399,
+      "customer": {
+        "name": "Probe Test User",
+        "phone": "9167021521",
+        "preferred_language": "en"
+      },
+      "address": {
+        "line1": "108, Civil Lines",
+        "city": "Mumbai",
+        "pincode": "400013"
+      },
+      "items": [
+        {
+          "sku": "SKU8413",
+          "name": "Kurta",
+          "qty": 1
+        }
+      ]
+    },
+    "attempts": 1
+  },
+  "pincode_valid": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:38 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 1a8d91090d87147387cb9c7ef6c6ceb6.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "RJwXjff3KtuYE3KZykZRvS_qDurN7DCoFoJCDFt_hKMjkfDD0uw9Ag=="
+    },
+    "body": {
+      "pincode": "560038",
+      "valid": true,
+      "serviceable": true
+    },
+    "attempts": 1
+  },
+  "pincode_unserved": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:38 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 35c652878e3288443245d4e3c9e24c68.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "2P4S-VcxpkmdfJDUaXdkmCUT1Tu5P9CXEmkYQn5wPUpXNbNoUEGoGQ=="
+    },
+    "body": {
+      "pincode": "999999",
+      "valid": true,
+      "serviceable": false
+    },
+    "attempts": 1
+  },
+  "pincode_invalid": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:38 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 93882c19d869aeda9507ec12b346304c.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "CEtxy4_txGPg6fnKwK3bLZWzPR0gPsQhOQ-__TbicnLVY2sLKi9Ivw=="
+    },
+    "body": {
+      "pincode": "40002",
+      "valid": false,
+      "serviceable": false
+    },
+    "attempts": 1
+  },
+  "reattempt_first": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:39 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 bc969ba533d1bb0d88e7582febd197b6.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "dij4kohcfC6ZKsU3p09vR-1bnqXWWYpldkDle9OM4RY9uCEpJk9jVw=="
+    },
+    "body": {
+      "awb": "DLVBEDF100000",
+      "status": "REATTEMPT_SCHEDULED",
+      "next_attempt": {
+        "date": "2026-12-25",
+        "slot": "morning"
+      },
+      "address": {
+        "line1": "108, Civil Lines",
+        "city": "Mumbai",
+        "pincode": "400013"
+      },
+      "payment_mode": "COD",
+      "payment_link": null,
+      "opted_out": false
+    },
+    "attempts": 1
+  },
+  "reattempt_same_key_same_body": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "idempotent-replay": "true",
+      "date": "Thu, 24 Dec 2026 05:33:39 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 4d35c0074536aab9e8eb675d6001dd8a.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "C2OVGUmYeV8GONTI7KWgPHufxnywpR0SUA-D-Du5ML4jdlswN_yGTw=="
+    },
+    "body": {
+      "awb": "DLVBEDF100000",
+      "status": "REATTEMPT_SCHEDULED",
+      "next_attempt": {
+        "date": "2026-12-25",
+        "slot": "morning"
+      },
+      "address": {
+        "line1": "108, Civil Lines",
+        "city": "Mumbai",
+        "pincode": "400013"
+      },
+      "payment_mode": "COD",
+      "payment_link": null,
+      "opted_out": false
+    },
+    "attempts": 1
+  },
+  "reattempt_same_key_diff_body": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "idempotent-replay": "true",
+      "date": "Thu, 24 Dec 2026 05:33:40 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 6601f837631f371db970c25547a23af2.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "OQfJD0dgCkvkYg8faPobl88D1safVGQW3KptMQRN4iWmRDqGy5nQFQ=="
+    },
+    "body": {
+      "awb": "DLVBEDF100000",
+      "status": "REATTEMPT_SCHEDULED",
+      "next_attempt": {
+        "date": "2026-12-25",
+        "slot": "morning"
+      },
+      "address": {
+        "line1": "108, Civil Lines",
+        "city": "Mumbai",
+        "pincode": "400013"
+      },
+      "payment_mode": "COD",
+      "payment_link": null,
+      "opted_out": false
+    },
+    "attempts": 1
+  },
+  "get_shipment_after_reattempt": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:40 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 0697d53df49869e80664efad5378a948.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "kiKkW9qH4-AgWJA0Cz1-crtf3yvbB2nrabVNECnQsJfLaIZ6WphgYg=="
+    },
+    "body": {
+      "awb": "DLVBEDF100000",
+      "brand": "Wakefit",
+      "status": "REATTEMPT_SCHEDULED",
+      "payment_mode": "COD",
+      "cod_amount": 399,
+      "address": {
+        "line1": "108, Civil Lines",
+        "city": "Mumbai",
+        "pincode": "400013"
+      },
+      "next_attempt": {
+        "date": "2026-12-25",
+        "slot": "morning"
+      },
+      "opted_out": false,
+      "timeline": [
+        {
+          "at": "2026-12-20T21:59:49.677Z",
+          "event": "DELIVERY_FAILED",
+          "detail": "CUSTOMER_NOT_REACHABLE"
+        },
+        {
+          "at": "2026-12-24T05:33:39.307Z",
+          "event": "REATTEMPT_SCHEDULED",
+          "detail": "2026-12-25 morning: probe test"
+        }
+      ]
+    },
+    "attempts": 1
+  },
+  "reattempt_out_of_range": {
+    "status": 422,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:40 GMT",
+      "x-cache": "Error from cloudfront",
+      "via": "1.1 bc969ba533d1bb0d88e7582febd197b6.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "npt3dXHiGVjDDF54ebIOPi18PZWKSiCYsmZs2YuYjBgo3ufMyMqW4w=="
+    },
+    "body": {
+      "error": {
+        "code": "BAD_DATE",
+        "message": "date must be between 2026-12-24 and 2026-12-27"
+      }
+    },
+    "attempts": 1
+  },
+  "address_update": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:41 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 9352e0dc4cf9cfd80e75d57434383338.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "QFhOViDVPYyjQ4b2v__s34WkoV9_PLDzwbH31k0Rbc1CbmClLU-iTg=="
+    },
+    "body": {
+      "awb": "DLVBEDF100001",
+      "status": "NDR",
+      "next_attempt": null,
+      "address": {
+        "line1": "Flat 302, Shanti Apartments",
+        "landmark": "SBI ATM",
+        "city": "Bengaluru",
+        "pincode": "560038"
+      },
+      "payment_mode": "COD",
+      "payment_link": null,
+      "opted_out": false
+    },
+    "attempts": 1
+  },
+  "get_shipment_after_address": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:42 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 35015fc7528a609c37ab8cb1291d69ac.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "OqkE60179ou7c6FRj6jgDJ9ZzAE07GU-bU7ZbyVtiT6eIMBTlp3uZw=="
+    },
+    "body": {
+      "awb": "DLVBEDF100001",
+      "brand": "Plum",
+      "status": "NDR",
+      "payment_mode": "COD",
+      "cod_amount": 749,
+      "address": {
+        "line1": "Flat 302, Shanti Apartments",
+        "landmark": "SBI ATM",
+        "city": "Bengaluru",
+        "pincode": "560038"
+      },
+      "next_attempt": null,
+      "opted_out": false,
+      "timeline": [
+        {
+          "at": "2026-12-20T21:30:35.181Z",
+          "event": "DELIVERY_FAILED",
+          "detail": "CUSTOMER_NOT_REACHABLE"
+        },
+        {
+          "at": "2026-12-24T05:33:41.280Z",
+          "event": "ADDRESS_UPDATED",
+          "detail": "Flat 302, Shanti Apartments, 560038"
+        }
+      ]
+    },
+    "attempts": 2
+  },
+  "payment_mode_prepaid": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:42 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 c05ef13aae110564771a171d6dcbc896.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "kQTYD8JG5ZoEs6ozm_CaKai8dKndxBnDTx_eOGknKATjTXsr5j9Lgg=="
+    },
+    "body": {
+      "awb": "DLVBEDF100002",
+      "status": "NDR",
+      "next_attempt": null,
+      "address": {
+        "line1": "247, Sector 12",
+        "city": "Mumbai",
+        "pincode": "400012"
+      },
+      "payment_mode": "PREPAID_PENDING",
+      "payment_link": "https://pay.dellivery.example/DLVBEDF100002",
+      "opted_out": false
+    },
+    "attempts": 1
+  },
+  "get_shipment_after_prepaid": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:43 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 4ab5175c5535a17bb5e5a52ea90bd1a2.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "XO3vGXNY45pigL2Yg3U_5D-1vrkhETrE4VuP23cH8DpkpoUSQegE6g=="
+    },
+    "body": {
+      "awb": "DLVBEDF100002",
+      "brand": "boAt",
+      "status": "NDR",
+      "payment_mode": "PREPAID_PENDING",
+      "cod_amount": 649,
+      "address": {
+        "line1": "247, Sector 12",
+        "city": "Mumbai",
+        "pincode": "400012"
+      },
+      "next_attempt": null,
+      "opted_out": false,
+      "timeline": [
+        {
+          "at": "2026-12-21T11:53:47.324Z",
+          "event": "DELIVERY_FAILED",
+          "detail": "CUSTOMER_NOT_REACHABLE"
+        },
+        {
+          "at": "2026-12-24T05:33:42.639Z",
+          "event": "PAYMENT_LINK_SENT",
+          "detail": "https://pay.dellivery.example/DLVBEDF100002"
+        }
+      ],
+      "payment_link": "https://pay.dellivery.example/DLVBEDF100002"
+    },
+    "attempts": 1
+  },
+  "rto": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:43 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 b7afa7f16cb8b8c685230bc49330b094.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "P5CaEs0SFSyWI5RWOPfyMake-eYTMvB8zhZ1TIC8QHFkQwsKbpVUYw=="
+    },
+    "body": {
+      "awb": "DLVBEDF100003",
+      "status": "RTO_CONFIRMED",
+      "next_attempt": null,
+      "address": {
+        "line1": "46, Indiranagar 2nd Stage",
+        "city": "Delhi",
+        "pincode": "110014"
+      },
+      "payment_mode": "COD",
+      "payment_link": null,
+      "opted_out": false
+    },
+    "attempts": 1
+  },
+  "get_shipment_after_rto": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:43 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 42a545bbdcaa487440aee4a90b7c6614.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "r9UTKH-0THIu48_lYWIdqGW9xeNBrDUCuP08v2xdOQWcy73a4Td6VQ=="
+    },
+    "body": {
+      "awb": "DLVBEDF100003",
+      "brand": "Sugar Cosmetics",
+      "status": "RTO_CONFIRMED",
+      "payment_mode": "COD",
+      "cod_amount": 999,
+      "address": {
+        "line1": "46, Indiranagar 2nd Stage",
+        "city": "Delhi",
+        "pincode": "110014"
+      },
+      "next_attempt": null,
+      "opted_out": false,
+      "timeline": [
+        {
+          "at": "2026-12-23T13:23:31.771Z",
+          "event": "DELIVERY_FAILED",
+          "detail": "CUSTOMER_NOT_REACHABLE"
+        },
+        {
+          "at": "2026-12-24T05:33:43.433Z",
+          "event": "RTO_CONFIRMED",
+          "detail": "CUSTOMER_REFUSED"
+        }
+      ]
+    },
+    "attempts": 1
+  },
+  "opt_out": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:44 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 d12aead5d47b6d8227b08c9b08dd5c6c.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "6TVu1zVSZvHto-RAFeEOlwx9i4PilLCckUhSG9zEtPV2Y7N1w-qTqA=="
+    },
+    "body": {
+      "awb": "DLVBEDF100004",
+      "status": "NDR",
+      "next_attempt": null,
+      "address": {
+        "line1": "218, Gandhi Nagar",
+        "city": "Bengaluru",
+        "pincode": "560076"
+      },
+      "payment_mode": "COD",
+      "payment_link": null,
+      "opted_out": true
+    },
+    "attempts": 1
+  },
+  "get_shipment_after_optout": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:44 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 bb1b665d4869e860202781af98560e8e.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "1MT-gbo8wqP0IRpLrcyxw61fUyFOHRzKBeAvZ88ruMbhjK2eUblazQ=="
+    },
+    "body": {
+      "awb": "DLVBEDF100004",
+      "brand": "Mamaearth",
+      "status": "NDR",
+      "payment_mode": "COD",
+      "cod_amount": 999,
+      "address": {
+        "line1": "218, Gandhi Nagar",
+        "city": "Bengaluru",
+        "pincode": "560076"
+      },
+      "next_attempt": null,
+      "opted_out": true,
+      "timeline": [
+        {
+          "at": "2026-12-22T04:48:23.783Z",
+          "event": "DELIVERY_FAILED",
+          "detail": "CUSTOMER_NOT_REACHABLE"
+        },
+        {
+          "at": "2026-12-24T05:33:44.221Z",
+          "event": "CUSTOMER_OPTED_OUT",
+          "detail": ""
+        }
+      ]
+    },
+    "attempts": 1
+  },
+  "webhook_register": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:45 GMT",
+      "x-cache": "Miss from cloudfront",
+      "via": "1.1 b7afa7f16cb8b8c685230bc49330b094.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "EGO6uQdTEYzxdOttiQsXMchaeJz5A0L5Akq604vahmPRRekD_le-rg=="
+    },
+    "body": {
+      "url": "https://example.com/webhooks/tms"
+    },
+    "attempts": 1
+  },
+  "shipment_404": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json",
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "date": "Thu, 24 Dec 2026 05:33:45 GMT",
+      "x-cache": "Error from cloudfront",
+      "via": "1.1 9352e0dc4cf9cfd80e75d57434383338.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "DEL54-P4",
+      "x-amz-cf-id": "C9LxQ8KtduOmvuNnRAB_BSbaYr5UurDAwcpRLnBdK8OgxrTeiensiQ=="
+    },
+    "body": {
+      "error": {
+        "code": "NOT_FOUND",
+        "message": "No such shipment"
+      }
+    },
+    "attempts": 1
+  }
+}
