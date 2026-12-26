@@ -171,19 +171,19 @@ docker compose up --build
 
 ## Deploying to Fly.io (Always-On Single Docker Deployment)
 
-This repository includes [fly.toml](fly.toml) configured for **Mumbai (`bom`)**, `auto_stop_machines = "off"`, `min_machines_running = 1` (never sleeps), and `/health` checks using the multi-stage `Dockerfile` (built on Fly's remote builder — no local Docker required).
+This repository includes [fly.toml](fly.toml) configured for **Singapore (`sin`)**, `auto_stop_machines = "off"`, `min_machines_running = 1` (never sleeps), and `/health` checks using the multi-stage `Dockerfile` (built on Fly's remote builder — no local Docker required).
 
 ```powershell
 # 1. Install Fly CLI (Windows PowerShell) and sign in
 powershell -Command "iwr https://fly.io/install.ps1 -useb | iex"
 fly auth login
 
-# 2. Create the Fly app (pick a unique name if `dellivery-ndr-rescue` is taken, and update `app =` in fly.toml)
-fly apps create dellivery-ndr-rescue
+# 2. Create the Fly app (pick a unique name and set `app =` in fly.toml)
+fly apps create dellivery-ndr-rescue-revuu
 
 # 3. Provision Postgres & attach DATABASE_URL automatically (or set an external Neon/Supabase Postgres DATABASE_URL via fly secrets)
-fly postgres create --name dellivery-ndr-pg --region bom --initial-cluster-size 1 --vm-size shared-cpu-1x --volume-size 1
-fly postgres attach dellivery-ndr-pg -a dellivery-ndr-rescue
+fly postgres create --name dellivery-ndr-pg-revuu --region sin --initial-cluster-size 1 --vm-size shared-cpu-1x --volume-size 1
+fly postgres attach dellivery-ndr-pg-revuu -a dellivery-ndr-rescue-revuu
 
 # 4. Set secrets (values read from your .env; never committed)
 fly secrets set `
@@ -198,7 +198,7 @@ fly deploy --remote-only --ha=false
 
 # 6. Verify live health
 fly status
-curl https://<your-app-name>.fly.dev/health
+curl https://dellivery-ndr-rescue-revuu.fly.dev/health
 ```
 
 *Tip: Use `--ha=false` so Fly runs 1 always-on machine (keeps in-memory `eval_key_vault` consistent across `/api/eval/*` turns and keeps cost minimal).*

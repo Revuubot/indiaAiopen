@@ -1,7 +1,7 @@
 # Fly.io always-on single-Docker deployment for Dellivery NDR Rescue
 # Change `app` to a globally unique name if needed before `fly deploy`.
-app = "dellivery-ndr-rescue"
-primary_region = "bom"
+app = "dellivery-ndr-rescue-revuu"
+primary_region = "sin"
 
 [build]
   dockerfile = "Dockerfile"
