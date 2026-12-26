@@ -205,6 +205,8 @@ curl https://dellivery-ndr-rescue-revuu.fly.dev/health
 
 *Tip: Use `--ha=false` so Fly runs 1 always-on machine (keeps in-memory `eval_key_vault` consistent across `/api/eval/*` turns and keeps cost minimal).*
 
+> **Important (Fly.io Trial accounts):** Without a credit card on Fly.io (`https://fly.io/trial`), Fly forcibly stops every machine (both the web app and Fly Postgres) after **5 minutes** (`Trial machine stopping. To run for longer than 5m0s, add a credit card...`). Add a payment method on Fly.io for 24/7 always-on uptime, or deploy on Railway / another always-on Docker host.
+
 ---
 
 ## Eval Hooks API (`EVAL_HOOKS=1`)

@@ -17,7 +17,7 @@ from app.api.chat_routes import router as chat_router
 from app.api.eval_routes import router as eval_router
 from app.api.ops_routes import router as ops_router
 from app.config import Settings, get_settings
-from app.db.base import Base, build_engine, build_session_factory
+from app.db.base import Base, build_engine, build_session_factory, init_database_with_retry
 from app.llm.client import LLMClient
 from app.logging_utils import configure_logging
 from app.tms.client import TMSClient
@@ -40,9 +40,8 @@ def create_app(
     cfg = settings or get_settings()
 
     engine_db = build_engine(cfg.sqlalchemy_database_url)
-    Base.metadata.create_all(engine_db)
     session_factory = build_session_factory(engine_db)
-    seed_default_brands(session_factory)
+    init_database_with_retry(engine_db, post_init=lambda: seed_default_brands(session_factory))
 
     rate_limiter = SharedRateLimiter(
         session_factory=session_factory,
