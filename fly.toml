@@ -1,0 +1,48 @@
+# Fly.io always-on single-Docker deployment for Dellivery NDR Rescue
+# Change `app` to a globally unique name if needed before `fly deploy`.
+app = "dellivery-ndr-rescue"
+primary_region = "bom"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  APP_ENV = "production"
+  PORT = "8000"
+  EVAL_HOOKS = "1"
+  TMS_BASE_URL = "https://d2fx6o52qv8n2b.cloudfront.net"
+  TMS_RATE_LIMIT_PER_MIN = "25"
+  TMS_POLL_INTERVAL_SECONDS = "60"
+  TMS_POLL_ENABLED = "1"
+  LLM_PROVIDER = "gemini"
+  LLM_MODEL = "gemini-3.5-flash-lite"
+  LLM_INPUT_COST_PER_1M_INR = "8.5"
+  LLM_OUTPUT_COST_PER_1M_INR = "34.0"
+  REMINDER_DELAY_MINUTES = "30"
+  DESK_CONTACT = "Dellivery NDR Desk: +91-124-400-0100 | ndr-desk@dellivery.example"
+  FEATURE_DECISION_TRAIL = "1"
+  FEATURE_FAILURE_DEMO = "1"
+  FEATURE_QUICK_REPLIES = "1"
+  FEATURE_HANDOFF_CARD = "1"
+  FEATURE_BRAND_SETTINGS = "1"
+  FEATURE_VOICE_FOLLOWUP = "0"
+
+[http_service]
+  internal_port = 8000
+  force_https = true
+  auto_stop_machines = "off"
+  auto_start_machines = true
+  min_machines_running = 1
+  processes = ["app"]
+
+  [[http_service.checks]]
+    interval = "30s"
+    timeout = "5s"
+    grace_period = "15s"
+    method = "GET"
+    path = "/health"
+
+[[vm]]
+  memory = "512mb"
+  cpu_kind = "shared"
+  cpus = 1
