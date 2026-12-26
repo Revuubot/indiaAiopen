@@ -2,7 +2,7 @@
 
 WhatsApp-style automated NDR (Non-Delivery Report) rescue agent and Ops Console for failed COD shipments, built with **FastAPI**, **PostgreSQL**, and **React** in a single Docker deployment (no agent framework).
 
-> See [docs/discovery.md](docs/discovery.md) for the pilot problem framing, data analysis, and product decisions.
+> See [docs/discovery.md](docs/discovery.md) for the pilot problem framing, data analysis, and product decisions, and [ARCHITECTURE.md](ARCHITECTURE.md) for the detailed system architecture, sequence diagrams, PII boundaries, and database schema.
 
 ---
 
