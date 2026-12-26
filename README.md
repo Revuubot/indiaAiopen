@@ -2,7 +2,7 @@
 
 WhatsApp-style automated NDR (Non-Delivery Report) rescue agent and Ops Console for failed COD shipments, built with **FastAPI**, **PostgreSQL**, and **React** in a single Docker deployment (no agent framework).
 
-> **Live Deployment (Fly.io + PostgreSQL, always-on):** https://dellivery-ndr-rescue-revuu.fly.dev (`/chat`, `/ops`, `/health`, `/api/eval/*`)
+> **Live Deployment (Azure Container Apps + Azure PostgreSQL 16, always-on):** https://dellivery-ndr-rescue.ashycoast-76df89e9.malaysiawest.azurecontainerapps.io (`/chat`, `/ops`, `/health`, `/api/eval/*`)
 >
 > See [docs/discovery.md](docs/discovery.md) for the pilot problem framing, data analysis, and product decisions, and [ARCHITECTURE.md](ARCHITECTURE.md) for the detailed system architecture, sequence diagrams, PII boundaries, and database schema.
 
@@ -38,7 +38,7 @@ Grader/Eval ───►│                                                    �
                                           │
                     ┌─────────────────────┴─────────────────────┐
                     ▼                                           ▼
-           PostgreSQL (Railway)                        Dellivery TMS API
+           PostgreSQL (Azure / Railway)                Dellivery TMS API
        (outbox, limiter, conversations,            (30/min server limit, 5xx
         masked messages, opted_out_phones,          flaky, Idempotency-Key)
         brand_configs, llm_usage_logs)
@@ -205,7 +205,18 @@ curl https://dellivery-ndr-rescue-revuu.fly.dev/health
 
 *Tip: Use `--ha=false` so Fly runs 1 always-on machine (keeps in-memory `eval_key_vault` consistent across `/api/eval/*` turns and keeps cost minimal).*
 
-> **Important (Fly.io Trial accounts):** Without a credit card on Fly.io (`https://fly.io/trial`), Fly forcibly stops every machine (both the web app and Fly Postgres) after **5 minutes** (`Trial machine stopping. To run for longer than 5m0s, add a credit card...`). Add a payment method on Fly.io for 24/7 always-on uptime, or deploy on Railway / another always-on Docker host.
+> **Important (Fly.io Trial accounts):** Without a credit card on Fly.io (`https://fly.io/trial`), Fly forcibly stops every machine (both the web app and Fly Postgres) after **5 minutes** (`Trial machine stopping. To run for longer than 5m0s, add a credit card...`). Add a payment method on Fly.io for 24/7 always-on uptime, or deploy on Azure Container Apps / Railway.
+
+---
+
+## Deploying to Azure Container Apps (Always-On Single Docker + PostgreSQL)
+
+The live deployment runs on **Microsoft Azure Container Apps** (`malaysiawest`, `minReplicas=1`, `maxReplicas=1` — never sleeps) paired with **Azure Database for PostgreSQL 16 Flexible Server** (`Standard_B1ms`), with automatic Docker image builds published to GitHub Container Registry via [.github/workflows/docker-publish.yml](.github/workflows/docker-publish.yml):
+
+1. Every push to `main` builds the multi-stage `Dockerfile` (`linux/amd64`) and publishes `ghcr.io/revuubot/indiaaiopen:latest`.
+2. Provision Azure PostgreSQL Flexible Server (`--public-access 0.0.0.0`, SSL `sslmode=require`) and an Azure Container Apps Environment in a Gemini-supported region (e.g., `malaysiawest` — avoid `eastasia` / Hong Kong, which Google Gemini API geo-blocks).
+3. Deploy the Container App with `minReplicas=1`, `maxReplicas=1`, target port `8000`, readiness/liveness probes on `/health`, and all secrets stored as Azure Container Apps secrets (`database-url`, `tms-api-key`, `llm-api-key`, `ops-admin-password`, `app-secret-key`).
+4. Verify `GET https://dellivery-ndr-rescue.ashycoast-76df89e9.malaysiawest.azurecontainerapps.io/health` returns `{"status": "ok", ...}`.
 
 ---
 
